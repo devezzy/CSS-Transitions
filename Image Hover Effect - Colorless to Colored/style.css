@@ -1,0 +1,35 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'cascadia code';
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background:
+        linear-gradient(#101, #10174a);
+}
+
+.image-container {
+    height: 200px;
+    width: 200px;
+    cursor: pointer;
+}
+
+.image-container img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+
+    filter: grayscale(1);
+    transition: 0.2s ease;
+}
+
+.image-container img:hover {
+    filter: grayscale(0);
+}
